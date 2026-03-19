@@ -8,7 +8,7 @@ else if (powerUp === "flower") {
     effect = "Mario can shoot fireballs!";
 }
 else if (powerUp === "star") {
-    effect = "Mario is invicible!";
+    effect = "Mario is invincible!";
 }
 else if (powerUp === "none") {
     effect = "Mario is normal";
